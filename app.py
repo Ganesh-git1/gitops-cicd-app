@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Hello Ganesh, GitOps CI/CD app is working"
+    return "Hello Ganesh, GitOps CI/CD app v2 deployed by ArgoCD"
 
 
 @app.route("/health")
